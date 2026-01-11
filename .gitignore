@@ -1,0 +1,42 @@
+# Claude Code local settings
+.claude/settings.local.json
+
+# Cursor IDE files
+.cursorindexingignore
+
+# SpecStory (development tool)
+.specstory/
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+temp/
+tmp/
+
+# Compressed files (if used for testing)
+*.zip
+*.tar.gz
+*.rar
