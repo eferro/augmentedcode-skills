@@ -1,9 +1,9 @@
 ---
-name: mutation-testing
-description: Mutation testing patterns for verifying test effectiveness. Use when analyzing branch code to find weak or missing tests.
+name: mutation-testing-js
+description: Mutation testing patterns for JavaScript and TypeScript using Stryker. Use when analyzing JavaScript/TypeScript branch code to find weak or missing tests, verifying test effectiveness in JS/TS projects, or strengthening test suites for Node.js applications.
 ---
 
-# Mutation Testing
+# Mutation Testing for JavaScript/TypeScript
 
 Mutation testing answers the question: **"Are my tests actually catching bugs?"**
 

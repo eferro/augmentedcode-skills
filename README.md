@@ -28,6 +28,59 @@ Analyze and improve test code quality using Kent Beck's Test Desiderata framewor
 
 **Attribution:** All Test Desiderata concepts are created by Kent Beck. See [testdesiderata.com](https://testdesiderata.com/)
 
+---
+
+### Mutation Testing - JavaScript/TypeScript
+
+Analyze JavaScript and TypeScript code using mutation testing to verify test effectiveness and find weak tests.
+
+**Use this skill when:**
+- Analyzing JavaScript/TypeScript branches for weak tests
+- Verifying test effectiveness in JS/TS projects
+- Strengthening test suites for Node.js applications
+- Reviewing code changes to ensure tests catch potential bugs
+- Integrating with Stryker for automated mutation testing
+
+**Key features:**
+- Systematic branch analysis for changed code
+- Mental mutation operators (arithmetic, conditional, logical, string, array operations)
+- Concrete examples showing weak vs. strong tests
+- Stryker integration guidance
+- Test strengthening patterns specific to JavaScript/TypeScript
+- Method expression mutations (startsWith, endsWith, some, every, etc.)
+- Optional chaining and nullish coalescing mutations
+
+**Location:** [`mutation-testing-js/`](mutation-testing-js/)
+
+**Attribution:** Based on mutation testing patterns by Paul Hammond. See [blog.sulami.xyz/posts/mutation-testing](https://blog.sulami.xyz/posts/mutation-testing/)
+
+---
+
+### Mutation Testing - Python
+
+Analyze Python code using mutation testing to verify pytest effectiveness and find weak tests.
+
+**Use this skill when:**
+- Analyzing Python branches for weak tests
+- Verifying pytest test effectiveness
+- Strengthening Python test suites
+- Reviewing Python code changes to ensure tests catch potential bugs
+- Integrating with mutmut for automated mutation testing
+
+**Key features:**
+- Systematic branch analysis for changed Python code
+- Python-specific mutation operators (arithmetic, comparison, boolean, identity, membership)
+- Concrete examples with pytest assertions
+- mutmut integration guidance (installation, configuration, workflow)
+- Python-specific patterns: dictionary operations, None handling, list comprehensions, exception handling
+- Test strengthening patterns for pytest
+- Identity check mutations (`is` vs `==`)
+- Collection mutations (list, dict, set)
+
+**Location:** [`mutation-testing-python/`](mutation-testing-python/)
+
+**Attribution:** Based on mutation testing patterns by Paul Hammond, adapted for Python. See [blog.sulami.xyz/posts/mutation-testing](https://blog.sulami.xyz/posts/mutation-testing/)
+
 ## Installation
 
 ### Project-level Installation
@@ -38,6 +91,8 @@ To make a skill available to everyone working on your project:
 # From your project root
 mkdir -p .claude/skills
 cp -r path/to/this/repo/test-desiderata .claude/skills/
+cp -r path/to/this/repo/mutation-testing-js .claude/skills/
+cp -r path/to/this/repo/mutation-testing-python .claude/skills/
 ```
 
 Commit the `.claude/skills/` directory to your repository.
@@ -49,13 +104,18 @@ To make a skill available across all your projects:
 ```bash
 mkdir -p ~/.claude/skills
 cp -r path/to/this/repo/test-desiderata ~/.claude/skills/
+cp -r path/to/this/repo/mutation-testing-js ~/.claude/skills/
+cp -r path/to/this/repo/mutation-testing-python ~/.claude/skills/
 ```
 
 ## Usage
 
 ### Automatic Activation
 
-Claude Code automatically activates skills based on context. For example, the Test Desiderata skill activates when you're working with test files.
+Claude Code automatically activates skills based on context. For example:
+- **Test Desiderata** activates when analyzing test files
+- **Mutation Testing - JavaScript/TypeScript** activates when reviewing JS/TS code changes
+- **Mutation Testing - Python** activates when reviewing Python code changes
 
 ### Manual Invocation
 
@@ -63,13 +123,31 @@ You can also explicitly invoke a skill using slash commands:
 
 ```bash
 /test-desiderata
+/mutation-testing-js
+/mutation-testing-python
 ```
 
-Then ask Claude to analyze your tests:
+Then ask Claude to analyze your code:
+
+**For test quality:**
 ```
 "Analyze the tests in tests/user_test.py and suggest improvements"
 "Are these tests well isolated?"
 "How can I make these tests faster?"
+```
+
+**For mutation testing (JavaScript/TypeScript):**
+```
+"Review the changes in src/calculator.ts for weak tests"
+"Would my tests catch a mutant that changes >= to >?"
+"How can I strengthen the tests for the canAccess function?"
+```
+
+**For mutation testing (Python):**
+```
+"Review the changes in src/auth.py for weak tests"
+"Would my tests catch a mutant that changes 'and' to 'or'?"
+"Analyze the calculate_discount function for surviving mutants"
 ```
 
 ## Skill Structure
