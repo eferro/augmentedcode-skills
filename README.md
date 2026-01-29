@@ -53,6 +53,7 @@ Analyze JavaScript and TypeScript code using mutation testing to verify test eff
 **Location:** [`mutation-testing-js/`](mutation-testing-js/)
 
 **Attribution:** Mutation testing patterns by Paul Hammond. [https://github.com/citypaul/.dotfiles/blob/main/claude/.claude/skills/mutation-testing/SKILL.md](https://github.com/citypaul/.dotfiles/blob/main/claude/.claude/skills/mutation-testing/SKILL.md)
+
 ---
 
 ### Mutation Testing - Python
@@ -79,6 +80,8 @@ Analyze Python code using mutation testing to verify pytest effectiveness and fi
 **Location:** [`mutation-testing-python/`](mutation-testing-python/)
 
 **Attribution:** Based on mutation testing patterns by Paul Hammond adapted to python. [https://github.com/citypaul/.dotfiles/blob/main/claude/.claude/skills/mutation-testing/SKILL.md](https://github.com/citypaul/.dotfiles/blob/main/claude/.claude/skills/mutation-testing/SKILL.md)
+
+---
 
 ## Installation
 
